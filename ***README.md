@@ -4,9 +4,7 @@
 
 >Helping people make sense of their data
 - **Data Analytics Consultant** @[The Information Lab](https://www.theinformationlab.co.uk)
-- **Skills**: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, Databricks, Snowflake, AWS, PowerBI. Cloud Software, LLMs, Claude Code
-
-`VOTD`
+- **Skills**: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, Databricks, Snowflake, AWS, PowerBI, DAX, Cloud Software, LLMs, Claude Code
 
 <div align="left">
 <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white">
@@ -21,8 +19,10 @@
 ### Certifications
 
 <div align= "center">
-<img src="https://images.credly.com/size/340x340/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width="12.5%">
-<img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="12.5%">
+  <img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="12.5%">
+  <img src="https://images.credly.com/size/340x340/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width="12.5%">
+  <img src="https://github.com/user-attachments/assets/975ff8dd-d4ff-43bf-9351-f034ba249d6b" alt="alteryx-designer-advanced-certification" width="12.5%">
+  <img src="https://github.com/user-attachments/assets/a95ae8a5-cadd-4f5f-acdb-c4c10259b820" alt="alteryx-designer-cloud-core" width="12.5%">
 </div>
 
 ---
