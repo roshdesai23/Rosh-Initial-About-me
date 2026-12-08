@@ -4,7 +4,7 @@
 
 >Helping people make sense of their data
 - **Data Analytics Consultant** @[The Information Lab](https://www.theinformationlab.co.uk)
-- Skills: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, PowerBI
+- **Skills**: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, PowerBI. Cloud Software, LLMs, Claude Code
 
 `VOTD`
 
