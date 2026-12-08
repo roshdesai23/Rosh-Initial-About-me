@@ -4,7 +4,7 @@
 
 >Helping people make sense of their data
 - **Data Analytics Consultant** @[The Information Lab](https://www.theinformationlab.co.uk)
-- **Skills**: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, PowerBI. Cloud Software, LLMs, Claude Code
+- **Skills**: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, Databricks, Snowflake, AWS, PowerBI. Cloud Software, LLMs, Claude Code
 
 `VOTD`
 
@@ -30,9 +30,9 @@
 
 | Name | Project Description | Tools |
 | -- | -- | -- |
-| Mental Health Dashboard | Build a dashboard using data on concurrent issues for the final application process of The Information Lab | Excel, SQL, Tableau |
+| Mental Health Dashboard | Build a dashboard using data on concurrent issues | Excel, SQL, Tableau |
 | Billboard Top 100 | Build a dashboard using a given dataset for the final application process of The Information Lab | Excel, SQL, Tableau, Alteryx |
-
+| Altas Hotels Pipeline Restructure | Decommission a Python script for a restructure of an entire company's data ingestion process turning it into an event driven process | Alteryx, Snowflake, Python |
 ---
 ### Tableau Visualisations 
 <a href="https://public.tableau.com/app/profile/roshan.desai/viz/DSFinalApplication-DoesAmericawanttodancewithme/FinalDashboard">
