@@ -4,14 +4,15 @@
 
 >Helping people make sense of their data
 - **Data Analytics Consultant** @[The Information Lab](https://www.theinformationlab.co.uk)
-- **Skills**: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, Databricks, Snowflake, AWS, PowerBI, DAX, Cloud Software, LLMs, Claude Code
+- **Skills**: Data Analysis, Data Visualisation, Data Engineering, Tableau, Alteryx, Databricks, dbt, Snowflake, AWS, PowerBI, DAX, Cloud Software, LLMs, Claude Code
 
 <div align="left">
 <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white">
   <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=power-bi&logoColor=black">
     <img src="https://img.shields.io/badge/Alteryx-00A3CC?style=for-the-badge&logo=tableau&logoColor=white">
   <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54">
- 
+ <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white">
+<img src="https://img.shields.io/badge/snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white">
   </div>
 
     
