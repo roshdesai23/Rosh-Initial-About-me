@@ -31,7 +31,7 @@
 | Name | Project Description | Tools |
 | -- | -- | -- |
 | Mental Health Dashboard | Build a dashboard using data on concurrent issues for the final application process of The Information Lab | Excel, SQL, Tableau |
-| -- | -- | -- |
+| Billboard Top 100 | Build a dashboard using a given dataset for the final application process of The Information Lab | Excel, SQL, Tableau, Alteryx |
 
 ---
 ### Tableau Visualisations 
