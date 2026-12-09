@@ -34,6 +34,7 @@
 | Mental Health Dashboard | Build a dashboard using data on concurrent issues | Excel, SQL, Tableau |
 | Billboard Top 100 | Build a dashboard using a given dataset for the final application process of The Information Lab | Excel, SQL, Tableau, Alteryx |
 | Altas Hotels Pipeline Restructure | Decommission a Python script for a restructure of an entire company's data ingestion process turning it into an event driven process | Alteryx, Snowflake, Python |
+| Chelsea Football Club | Create 3 PowerBI Dashboards for Academy Player Analysis | PowerBI, PowerQuery, Snowflake |
 ---
 ### Tableau Visualisations 
 <a href="https://public.tableau.com/app/profile/roshan.desai/viz/DSFinalApplication-DoesAmericawanttodancewithme/FinalDashboard">
